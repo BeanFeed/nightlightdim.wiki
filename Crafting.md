@@ -3,7 +3,8 @@
 ### Reviving Rod
 ![image](https://cdn.discordapp.com/attachments/976199824867225651/989221718407122974/unknown.png?size=4096)
 
-You Get Dead Sticks From The Dead Bushes In The Nightlight Dimension \n
+You Get Dead Sticks From The Dead Bushes In The Nightlight Dimension
+
 For Versions Below 0.5.0 Replace The Dead Moss(Dropped By Reaper) With Wither Skeleton Skull
 
 ### Damned Armor
